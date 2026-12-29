@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['AnnualCrop', 'Forest', 'HerbaceousVegetation', 'Highway', 'Industrial', 'Pasture', 'PermanentCrop', 'Residential', 'River', 'Sealake']
+
+roboflow:
+  workspace: ibtissamworksapce
+  project: eurosat-x8kcl
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ibtissamworksapce/eurosat-x8kcl/dataset/1

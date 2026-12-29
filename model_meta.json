@@ -1,0 +1,62 @@
+{
+  "model": "Gradient Boosting",
+  "sklearn_version": "1.6.1",
+  "features": [
+    "humidity",
+    "temperature",
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "Sealake",
+    "background",
+    "pH",
+    "N",
+    "P",
+    "K",
+    "soil_type"
+  ],
+  "numeric_features": [
+    "humidity",
+    "temperature",
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "Sealake",
+    "background",
+    "pH",
+    "N",
+    "P",
+    "K"
+  ],
+  "categorical_features": [
+    "soil_type"
+  ],
+  "classes": [
+    "Banana",
+    "Chickpea",
+    "Coconut",
+    "Coffee",
+    "Cotton",
+    "Groundnut",
+    "Maize",
+    "Mango",
+    "Pigeon Pea",
+    "Ragi",
+    "Rice",
+    "Sugarcane"
+  ],
+  "test_accuracy": 0.788,
+  "test_f1_macro": 0.7876
+}
