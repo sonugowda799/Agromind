@@ -108,6 +108,5 @@ Maharaja Institute of Technology Thandavapura
 
 Visvesvaraya Technological University (VTU)
 
-⸻
 
 AgroMind – Smarter Technology for Sustainable Agriculture.
